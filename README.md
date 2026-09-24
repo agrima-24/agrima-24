@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Agrima</h1>
-<h3 align="center">3rd Year Computer Engineering Student</h3>
+<h3 align="center">Final Year Computer Engineering Student</h3>
 
 <p align="center">
 Curious learner • Data & Problem Solving • Growing one repo at a time
