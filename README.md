@@ -8,7 +8,7 @@ Curious learner • Data & Problem Solving • Growing one repo at a time
 ---
 
 ### 👩‍💻 About Me
-- 🎓 3rd Year Computer Engineering student at **VIT Pune**
+- 🎓 4th Year Computer Engineering student at **VIT Pune**
 - 🧠 Strong interest in **Data Analytics & Problem Solving**
 - 🐍 Working primarily with **Python & SQL**
 - 📊 Learning how to turn data into insights
